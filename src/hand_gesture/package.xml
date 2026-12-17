@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>hand_gesture</name>
+  <version>0.1.0</version>
+  <description>Real-time gesture recognition (MediaPipe + classifier) driving the prosthetic hand</description>
+  <maintainer email="todo@example.com">TODO</maintainer>
+  <license>BSD</license>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>trajectory_msgs</exec_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>
