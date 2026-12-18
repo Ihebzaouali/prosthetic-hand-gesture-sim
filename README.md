@@ -1,4 +1,4 @@
-# Prosthetic Hand — Real-Time Gesture Control (ROS 2)
+<img width="1732" height="981" alt="demoo" src="https://github.com/user-attachments/assets/0457a0c6-4c97-46b2-a6bf-f73d20095413" /># Prosthetic Hand — Real-Time Gesture Control (ROS 2)
 
 > 🔧 **Looking for the real-hardware version?** The Raspberry Pi implementation with the physical prosthetic arm is here: [prosthetic-hand-gesture-rpi](https://github.com/Ihebzaouali/prosthetic-hand-gesture-rpi).
 
@@ -12,7 +12,8 @@ Webcam → MediaPipe hand landmarks + gesture classification → smoothing → J
 
 ▶️ **[Watch the full demo video](https://drive.google.com/file/d/1KH2jEf_21nCUeaKw3F3O11mBHJKMYekC/view?usp=sharing)**: webcam gestures controlling the simulated hand in Gazebo.
 
-<img width="1732" height="981" alt="demo" src="https://github.com/user-attachments/assets/b768b8fc-1e31-46d9-83e6-27ede5519946" />
+<img width="1732" height="981" alt="demoo" src="https://github.com/user-attachments/assets/ce9e59aa-ef75-48f3-8796-59ccd0475a4e" />
+
 
 ## Features
 
