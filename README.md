@@ -1,6 +1,4 @@
-<img width="1732" height="981" alt="demoo" src="https://github.com/user-attachments/assets/0457a0c6-4c97-46b2-a6bf-f73d20095413" /># Prosthetic Hand — Real-Time Gesture Control (ROS 2)
-
-> 🔧 **Looking for the real-hardware version?** The Raspberry Pi implementation with the physical prosthetic arm is here: [prosthetic-hand-gesture-rpi](https://github.com/Ihebzaouali/prosthetic-hand-gesture-rpi).
+🔧 **Looking for the real-hardware version?** The Raspberry Pi implementation with the physical prosthetic arm is here: [prosthetic-hand-gesture-rpi](https://github.com/Ihebzaouali/prosthetic-hand-gesture-rpi).
 
 Control a 5-actuator prosthetic hand with your own hand gestures, in real time, from a plain webcam.
 
