@@ -8,7 +8,11 @@ Control a 5-actuator prosthetic hand with your own hand gestures, in real time, 
 Webcam → MediaPipe hand landmarks + gesture classification → smoothing → JointTrajectory → ros2_control → hand (Gazebo)
 ```
 
-<!-- Add a demo GIF here:  ![demo](docs/demo.gif) -->
+## Demo
+
+[![Prosthetic hand gesture control demo](docs/demo.png)](https://drive.google.com/file/d/1KH2jEf_21nCUeaKw3F3O11mBHJKMYekC/view?usp=sharing)
+
+▶️ **[Watch the full demo video](https://drive.google.com/file/d/1KH2jEf_21nCUeaKw3F3O11mBHJKMYekC/view?usp=sharing)**: webcam gestures controlling the simulated hand in Gazebo.
 
 ## Features
 
