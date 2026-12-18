@@ -11,6 +11,8 @@ Webcam → MediaPipe hand landmarks + gesture classification → smoothing → J
 ▶️ **[Watch the full demo video](https://drive.google.com/file/d/1KH2jEf_21nCUeaKw3F3O11mBHJKMYekC/view?usp=sharing)**: webcam gestures controlling the simulated hand in Gazebo.
 
 <img width="1732" height="981" alt="demoo" src="https://github.com/user-attachments/assets/ce9e59aa-ef75-48f3-8796-59ccd0475a4e" />
+<img width="1732" height="981" alt="demo" src="https://github.com/user-attachments/assets/27df73c8-c872-406c-bf6d-825dfd458e20" />
+
 
 
 ## Features
